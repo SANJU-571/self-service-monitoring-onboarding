@@ -1,4 +1,4 @@
-# Self-Service Monitoring Onboarding
+# Self-Service Observability and Centralized Incident Alerting Automation
 
 Application teams get Datadog monitors, alerts and a dashboard for their service by
 opening a pull request with one small YAML file. No tickets, no clicking through the
